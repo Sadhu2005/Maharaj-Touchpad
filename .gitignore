@@ -1,0 +1,26 @@
+# 1. Built application files  
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# 2. Build folders (We don't want to save compiled code)
+/build
+/app/build
+.gradle/
+.idea/
+
+# 3. Local configuration  
+local.properties
+sdk.dir
+
+# 4. Android Studio generated files
+*.iml
+*.hprof
+.cxx/
+.externalNativeBuild/
+
+# 5. OS-specific files (Junk files)
+.DS_Store
+Thumbs.db

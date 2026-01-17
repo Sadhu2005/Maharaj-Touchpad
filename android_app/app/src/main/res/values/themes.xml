@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- This is the base theme for the app, used by the system UI (e.g., the splash screen). -->
+    <!-- It is compatible with ComponentActivity. The actual UI is styled by the Compose theme. -->
+    <style name="Theme.BluetoothTouchpad" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

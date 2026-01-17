@@ -1,6 +1,4 @@
-Here is a professional, plain-text `README.md` file suitable for a standard engineering repository. It removes all iconography and focuses strictly on technical documentation.
-
----
+ ---
 
 ```markdown
 # Maharaj Touchpad
